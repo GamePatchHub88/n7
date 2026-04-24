@@ -1,0 +1,523 @@
+/* ===== RESET ===== */
+:root {
+  --color-primary: #0080ff;
+  --color-primary-dark: #0065cc;
+  --color-accent: #fa5757;
+  --color-muted: #9194a1;
+  --color-dark: #252646;
+  --color-off-white: #f7f7f7;
+  --color-white: #fff;
+  --color-border: #e0e0ee;
+  --pad: 2rem;
+  --radius-sm: 1rem;
+  --radius-md: 2rem;
+  --radius-lg: 4rem;
+  --desktop-width: 900px;
+  --transition: 0.25s ease;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+body {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  background-color: #ececec;
+  background-size: 14px 14px;
+  min-height: 100vh;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+  margin-top: 2rem;
+  max-width: 1440px;
+  width: 80%;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 2rem;
+}
+.cardlight {
+  background-color: hsl(31, 66%, 93%);
+  color: #000;
+  font-size: 3rem;
+  width: 25.5rem;
+  height: 32.75rem;
+  padding: 5rem 2rem;
+  border-radius: 1rem;
+  line-height: 0.9;
+}
+
+.t {
+  width: 25.5rem;
+}
+
+.cardlight h3 {
+  font-weight: 700;
+}
+.cardlight span {
+  color: hsl(256, 67%, 59%);
+  font-weight: 700;
+  display: block;
+  font-style: italic;
+}
+.cardlight img {
+  width: 100%;
+  height: auto;
+  margin-top: 3rem;
+}
+.cardpurple {
+  background-color: hsl(256, 67%, 59%);
+  color: #fff;
+  font-size: 3rem;
+  width: 48rem;
+  height: 24.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  border-radius: 1rem;
+  grid-column: 2 / 4;
+  margin-bottom: 2rem;
+}
+
+.r {
+  width: 48rem;
+  height: 24.25rem;
+}
+.r2 {
+  display: flex;
+  gap: 2rem;
+}
+
+.cardlight1 {
+  background-color: hsl(0, 0%, 100%);
+  color: #000;
+  font-size: 3rem;
+  width: 25.5rem;
+  height: 24rem;
+  padding: 0.5rem 2rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  line-height: 0.9;
+}
+
+.cardlight1 h3 {
+  font-weight: 700;
+  font-size: 2.8rem;
+}
+.cardlight1 span {
+  color: hsl(256, 67%, 59%);
+  font-weight: 700;
+  display: block;
+  font-style: italic;
+}
+.cardlight1 img {
+  width: 155%;
+  height: auto;
+  margin-top: 3rem;
+}
+
+.cardyellow1 {
+  background-color: hsl(39, 100%, 71%);
+  padding: 2rem 2rem;
+  border-radius: 1rem;
+  width: 25.5rem;
+  height: 24rem;
+  overflow: hidden;
+}
+.cardyellow1 h3 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.9;
+}
+.cardyellow1 img {
+  width: 100%;
+  height: 50%;
+  margin-top: 3rem;
+}
+
+.cardpurple h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  text-align: center;
+  font-style: italic;
+}
+.cardpurple span {
+  color: darkorange;
+}
+.cardpurple img {
+  width: 40%;
+  height: auto;
+  margin-top: 2rem;
+}
+.cardpurple p {
+  font-size: 1.5rem;
+}
+.cardlighttall {
+  background-color: hsl(254, 88%, 90%);
+  color: #000;
+  font-size: 3.1rem;
+  width: 25.5rem;
+  height: 50.5rem;
+  padding: 5rem 2rem;
+  border-radius: 1rem;
+  line-height: 0.9;
+  overflow: hidden;
+}
+
+.cardlighttall img {
+  width: 170%;
+  height: 65%;
+  margin-top: 3rem;
+}
+.cardlighttall p {
+  font-weight: 300;
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+.cardyellow {
+  background-color: hsl(39, 100%, 71%);
+  padding: 2rem 2rem;
+  border-radius: 1rem;
+  width: 25.5rem;
+  height: 40.75rem;
+  margin-top: 2rem;
+}
+.cardyellow h3 {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 0.9;
+}
+.cardyellow img {
+  width: 100%;
+  height: 60%;
+  margin-top: 3rem;
+}
+
+.r3 {
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+}
+.cr {
+  background-color: #fff;
+  border-radius: 1rem;
+  width: 25.5rem;
+  height: 23.4rem;
+  padding: 2rem;
+}
+.cr img {
+  width: 80%;
+  margin: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+.cr h1{
+  font-size: 5rem;
+}
+
+
+
+.cardcpurple{
+  display: flex;
+  padding: 2rem;
+  background-color: hsl(256, 67%, 59%);
+  color: #fff;
+  font-size: 2rem;
+  width: 48rem;
+  height: 23.4rem;
+  border-radius: 1rem;
+  margin-left: -22rem;
+  align-items: center;
+  justify-content: center;
+}
+.cardcpurple img{
+  height: 100%;
+  width: 45%;
+}
+.y{
+  display: flex;
+  flex-direction: column;
+  gap: 1.7rem;
+}
+
+
+
+.cardlight,
+.cardyellow,
+.cardlight1,
+.cardyellow1,
+.cardlighttall,
+.cr,
+.cardpurple,
+.cardcpurple {
+  box-shadow: 0 0 3px 3px #00000057;
+}
+
+
+
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 1100px) {
+  .container {
+    width: 90%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .t,
+  .r,
+  .y {
+    width: 100%;
+  }
+
+  .cardlight,
+  .cardyellow,
+  .cardlight1,
+  .cardyellow1,
+  .cardlighttall,
+  .cr,
+  .cardcpurple {
+    width: 100%;
+  }
+
+  .cardpurple {
+    width: 100%;
+    height: auto;
+    padding: 3rem 2rem;
+  }
+
+  .r {
+    width: 100%;
+    height: auto;
+  }
+
+  .r2 {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .r3 {
+    flex: 1;
+  }
+
+  .cardyellow1 {
+    flex: 1;
+    height: auto;
+    min-height: 24rem;
+  }
+
+  .cardcpurple {
+    margin-left: 0;
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+  }
+
+  .cardlighttall {
+    width: 100%;
+    height: auto;
+    min-height: 40rem;
+  }
+
+  .y {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    display: flex;
+    gap: 2rem;
+  }
+
+  .cardlighttall {
+    flex: 1;
+  }
+
+  .cardcpurple {
+    flex: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .card2{
+    margin-top: 3rem;
+  }
+  .container {
+    width: 92%;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cardlight{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .cardlight img{
+    width: 40%;
+
+  }
+
+
+  .cardlight h3{
+    font-size: 6.5rem;
+    text-align: center;
+  
+  }
+
+  .t,
+  .r,
+  .y {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .cardlight,
+  .cardyellow,
+  .cardlight1,
+  .cardyellow1,
+  .cardlighttall,
+  .cr,
+  .cardcpurple,
+  .cardpurple {
+    width: 100%;
+    height: auto;
+    min-height: unset;
+  }
+
+  .cardpurple {
+    grid-column: unset;
+    padding: 3rem 2rem;
+  }
+
+  .r2 {
+    flex-direction: column;
+  }
+
+  .r3 {
+    width: 100%;
+  }
+  .cardyellow img,
+  .cardyellow1 img {
+    width: 100%;
+    height: auto;
+    margin-top: 2rem;
+  }
+
+  .cardlight1 img {
+    width: 100%;
+  }
+
+  .cardlighttall img {
+    width: 100%;
+    height: auto;
+  }
+
+  .cardcpurple {
+    margin-left: 0;
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 2.5rem 2rem;
+  }
+
+  .cardcpurple img {
+    width: 60%;
+    height: auto;
+  }
+
+  .y {
+    flex-direction: column;
+  }
+
+  .cr img {
+    width: 60%;
+    margin: 1.5rem auto;
+  }
+
+  .cr h1 {
+    font-size: 4rem;
+  }
+
+  .cardpurple h1 {
+    font-size: 3rem;
+  }
+
+  .cardpurple img {
+    width: 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 55%;
+  }
+
+  .container {
+    width: 95%;
+    margin-top: 1rem;
+    gap: 1rem;
+  }
+
+  .t,
+  .r,
+  .y {
+    gap: 1rem;
+  }
+
+  .cardlight,
+  .cardyellow,
+  .cardpurple,
+  .cardlight1,
+  .cardyellow1,
+  .cardlighttall,
+  .cr,
+  .cardcpurple {
+    border-radius: 0.8rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .cardcpurple img {
+    width: 70%;
+  }
+
+  .cr h1 {
+    font-size: 3.5rem;
+  }
+}
