@@ -247,13 +247,11 @@ body {
   gap: 1rem;
   padding-top: 0.5rem;
 }
-.cr h1{
+.cr h1 {
   font-size: 5rem;
 }
 
-
-
-.cardcpurple{
+.cardcpurple {
   display: flex;
   padding: 2rem;
   background-color: hsl(256, 67%, 59%);
@@ -266,17 +264,15 @@ body {
   align-items: center;
   justify-content: center;
 }
-.cardcpurple img{
+.cardcpurple img {
   height: 100%;
   width: 45%;
 }
-.y{
+.y {
   display: flex;
   flex-direction: column;
   gap: 1.7rem;
 }
-
-
 
 .cardlight,
 .cardyellow,
@@ -286,11 +282,8 @@ body {
 .cr,
 .cardpurple,
 .cardcpurple {
-  box-shadow: 0 0 3px 3px #00000057;
+  box-shadow: 0 0 3px 3px #00000030;
 }
-
-
-
 
 /* ===== RESPONSIVE ===== */
 
@@ -372,31 +365,46 @@ body {
 }
 
 @media (max-width: 768px) {
-  .card2{
+  .t {
+    margin-bottom: 2rem;
+  }
+
+  .card2 {
     margin-top: 3rem;
   }
   .container {
     width: 92%;
     grid-template-columns: 1fr;
     gap: 1.5rem;
+    display: flex;
+    flex-direction: column;
   }
 
-  .cardlight{
+  .t {
+    order: 3;
+  }
+
+  .r {
+    order: 1;
+  }
+
+  .y {
+    order: 2;
+  }
+
+  .cardlight {
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
   }
-  .cardlight img{
+  .cardlight img {
     width: 40%;
-
   }
 
-
-  .cardlight h3{
+  .cardlight h3 {
     font-size: 6.5rem;
     text-align: center;
-  
   }
 
   .t,
